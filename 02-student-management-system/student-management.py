@@ -46,7 +46,42 @@ while ch!=6:
         if found == False:
             print("student not found!")
             
+    elif ch==4:
+        searchid = int(input("enter the id of the student:"))
+        found = False
+        for i in students:
+            if searchid == i["studentId"]:
+                found = True
+                print("name is:", i["Name"])
+                print("Mark is:", i["Marks"])
+                new_marks = int(input("enter the new marks:"))
+                i["Marks"] = new_marks
+                print("Successfully updated the new marks")
+                break
+        if found == False:
+                    print("student not found!")
+                
+    elif ch==5:
+        searchid = int(input("enter the id of the student:"))
+        found = False
+        for i in students:
+            if searchid == i["studentId"]:
+                found = True
+                print("name is:", i["Name"])
+                students.remove(i)
+                print("Removed the student successfully")
+                break
+        if found == False:
+            print("Student not found to be deleted!")
+            
+    elif ch==6:
+        print("Exiting....")
+        break
     
+        
+                
+        
+        
                 
             
         
